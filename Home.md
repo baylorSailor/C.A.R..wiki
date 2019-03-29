@@ -1,4 +1,4 @@
-[Website](https://baylorsailor.github.io/C.A.R./site)
+### [Project Website](https://baylorsailor.github.io/C.A.R./site)
 
 ## What is C.A.R.?
 
