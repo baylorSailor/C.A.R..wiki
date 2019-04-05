@@ -2,7 +2,7 @@
 
 ## What is C.A.R.?
 
-C.A.R. stands for Car Aggregate Reformed. It provides a simple, efficient, robut application for the provision and acquisition of a wide range of rental cars, promoting the reuse of vehicles.
+C.A.R. stands for Car Aggregate Reformed. It provides a simple, efficient, robust application for the provision and acquisition of a wide range of rental cars, promoting the reuse of vehicles.
 
 Currently, the vehicle industry is riddled with problems pertaining to recalls and maintenance. This process promotes more complexity and involvement of a driver’s busy lifestyle, not to mention the price associated with each repair. Throughout the life of a vehicle, general repairs can be easily avoided through the rental of vehicles. Renting a vehicle also allows drivers to operate exotic or newer model cars they would not otherwise get to use.
 
